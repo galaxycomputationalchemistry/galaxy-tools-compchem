@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.5+galaxy0
+
+- Use the RMSX 0.1.5 Conda package for trajectory analysis and R plotting.
+- Explicitly select C-alpha atoms so molecular slices preserve the released geometry.
+
 ## 0.1.0+galaxy1
 
 - First public-server candidate includes multi-chain analysis and Analysis metrics.

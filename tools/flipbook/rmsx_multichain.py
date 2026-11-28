@@ -410,6 +410,8 @@ def main() -> None:
             "palette": args.palette,
             "start_frame": args.start_frame,
             "make_plot": False,
+            # Keep one C-alpha per residue in Galaxy's molecular slices.
+            "full_backbone": False,
             "analysis_type": args.analysis_type,
         }
         if args.end_frame is not None:
