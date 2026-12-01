@@ -63,18 +63,9 @@ separate Galaxy history output.
 Dependency status
 -----------------
 
-The wrapper currently declares only the public, pinned runtime image
-``ghcr.io/antuneslab/flipbook-galaxy:0.2.3-galaxy0``. The image contains RMSX,
-MDAnalysis, the Python table stack, and the complete R plotting stack. It is
-built from RMSX Git tag ``v0.2.3``; that tag's ``pyproject.toml`` still reports
-``rmsx==0.1.0``, which is why the Galaxy tool version and version command report
-``0.1.0``. A Bioconda recipe for reconciled upstream RMSX 0.1.5 is prepared as
-follow-up work. Dependency resolution remains container-backed until clean
-installation and scientific equivalence are verified.
-
-The Galaxy runtime path must not install R packages at job runtime. The
-container and future Conda recipe should preinstall the R stack and tests should
-exercise plotting without network access.
+Version 0.1.5+galaxy0 requests the RMSX 0.1.5 Conda package. Its dependencies
+include MDAnalysis and the R plotting stack. Galaxy resolves the package
+before the job runs. The analysis and plotting steps can run offline.
 
 Publication notes
 -----------------
@@ -90,12 +81,9 @@ Publication notes
   ``rmsx.json`` datatype and native visualization registration. This wrapper's
   community CI therefore tests against ``dev`` until that code reaches
   a Galaxy release branch.
-* The pinned GHCR runtime is public and has been verified with an anonymous
-  pull.
+* Version 0.1.0+galaxy1 used the public GHCR runtime.
 * The Galaxy wrapper references the registered bio.tools identifier
   ``rmsx_and_flipbook``.
-* Upstream RMSX release metadata should be reconciled so the tag, package
-  version, and Galaxy wrapper version tell the same story.
 * Test-data provenance and the full transitive dependency license inventory
   should be kept with the review packet.
 
