@@ -201,7 +201,7 @@ class CompletenessTests(unittest.TestCase):
         self.assertEqual(
             expected[0]["cases"],
             frozenset(
-                ("flipbook", "0.1.0+galaxy1", index) for index in range(7)
+                ("flipbook", "0.1.5+galaxy0", index) for index in range(7)
             ),
         )
 
